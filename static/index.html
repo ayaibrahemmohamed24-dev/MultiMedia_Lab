@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Multimedia Systems Lab | College of IT</title>
+<script src="/static/theme.js"></script>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">
+    <div class="logo" aria-hidden="true">&lt;/&gt;</div>
+    <div>
+      <div class="eyebrow">College of IT &middot; Sinai University</div>
+      <h1>Multimedia Systems &amp; Programming <span class="accent">// Sessions Lab</span></h1>
+    </div>
+  </div>
+  <div class="stack">
+    <span class="chip">Python</span>
+    <span class="chip">OpenCV</span>
+    <span class="chip">NumPy</span>
+    <span class="chip">Matplotlib</span>
+    <span class="chip live"><i class="dot"></i>server online</span>
+    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch dark / light mode">
+      <span class="to-light">&#9728; Light</span><span class="to-dark">&#9790; Dark</span>
+    </button>
+  </div>
+</header>
+
+<div class="layout">
+  <aside>
+    <section class="card">
+      <h2><span class="num">01</span> Input image</h2>
+      <div class="drop" id="drop">
+        <div id="dropText">Click or drag an image here</div>
+      </div>
+      <input type="file" id="file" accept="image/*" hidden>
+      <label class="check"><input type="checkbox" id="synth"> Run without my image (use the session's built-in sample, if it has one)</label>
+    </section>
+
+    <section class="card">
+      <h2><span class="num">02</span> Run a session</h2>
+      <!-- One button per session. data-s must match the key in SESSIONS (server.py).
+           To add a session, copy one line and change data-s and the text. -->
+      <button class="btn primary" data-s="s04">Session 04 &ndash; Digital Images</button>
+      <button class="btn primary" data-s="s05">Session 05 &ndash; Histogram</button>
+      <button class="btn primary" data-s="s06">Session 06 &ndash; Color Models</button>
+      <button class="btn primary" data-s="s07">Session 07 &ndash; Image Quantization</button>
+      <!-- <button class="btn primary" data-s="s08">Session 08 &ndash; Your Title</button> -->
+    </section>
+
+    <section class="card">
+      <h2><span class="num">03</span> Results</h2>
+      <div id="results" class="placeholder">Run a session to see its figures.</div>
+    </section>
+  </aside>
+
+  <main class="card viewer">
+    <div class="status" id="status">No result yet.</div>
+    <div class="stage" id="stage"><span class="placeholder">The selected figure will appear here.</span></div>
+
+    <div class="terminal">
+      <div class="term-bar">
+        <i class="d r"></i><i class="d y"></i><i class="d g"></i>
+        <span>python &mdash; stdout</span>
+      </div>
+      <pre id="console">(printed output appears here)</pre>
+    </div>
+  </main>
+</div>
+
+<footer class="foot">Built with Python &middot; Flask &middot; OpenCV &middot; Matplotlib &mdash; the session code runs unmodified.</footer>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
