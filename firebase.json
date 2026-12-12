@@ -1,0 +1,42 @@
+{
+  "hosting": {
+    "site": "sinai-multimedia-lab",
+    "public": ".",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**",
+      "Dockerfile",
+      "Procfile",
+      "requirements.txt",
+      "server.py",
+      "__pycache__/**"
+    ],
+    "rewrites": [
+      {
+        "source": "/",
+        "destination": "/static/index.html"
+      },
+      {
+        "source": "/multimedia-lab",
+        "destination": "/static/index.html"
+      },
+      {
+        "source": "/session04-digital-images",
+        "destination": "/static/index.html"
+      },
+      {
+        "source": "/session05-histogram",
+        "destination": "/static/index.html"
+      },
+      {
+        "source": "/session06-color-models",
+        "destination": "/static/index.html"
+      },
+      {
+        "source": "/session07-image-quantization",
+        "destination": "/static/index.html"
+      }
+    ]
+  }
+}
